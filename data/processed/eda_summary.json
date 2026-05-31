@@ -1,0 +1,69 @@
+{
+    "global": {
+        "total_customers": 1000,
+        "total_transactions": 15000,
+        "total_revenue": 2696356.2,
+        "average_transaction_value": 179.75708,
+        "average_age": 37.731,
+        "average_income": 64962.0375,
+        "average_engagement_score": 5.538,
+        "overall_churn_rate": 0.359
+    },
+    "segments": {
+        "Lost Customers": {
+            "customer_count": 195,
+            "percentage_of_total": 19.5,
+            "average_age": 38.646153846153844,
+            "average_income": 66403.80961538461,
+            "average_recency": 234.82179487179488,
+            "average_frequency": 11.507692307692308,
+            "average_monetary": 2064.9775384615386,
+            "average_spending_per_tx": 178.24111014220847,
+            "churn_rate": 0.7230769230769231
+        },
+        "Loyal Customers": {
+            "customer_count": 343,
+            "percentage_of_total": 34.300000000000004,
+            "average_age": 37.221574344023324,
+            "average_income": 65300.915451895045,
+            "average_recency": 49.12536443148688,
+            "average_frequency": 15.613702623906706,
+            "average_monetary": 2752.4798432944604,
+            "average_spending_per_tx": 176.7922085535759,
+            "churn_rate": 0.13411078717201166
+        },
+        "New Customers": {
+            "customer_count": 139,
+            "percentage_of_total": 13.900000000000002,
+            "average_age": 37.0863309352518,
+            "average_income": 66100.05665467626,
+            "average_recency": 19.237410071942445,
+            "average_frequency": 11.647482014388489,
+            "average_monetary": 2096.1012949640285,
+            "average_spending_per_tx": 179.40607115204466,
+            "churn_rate": 0.0
+        },
+        "At Risk Customers": {
+            "customer_count": 201,
+            "percentage_of_total": 20.1,
+            "average_age": 38.440298507462686,
+            "average_income": 63491.994402985074,
+            "average_recency": 244.17039800995025,
+            "average_frequency": 17.082089552238806,
+            "average_monetary": 2989.2510820895523,
+            "average_spending_per_tx": 174.87615998409208,
+            "churn_rate": 0.8557213930348259
+        },
+        "VIP Customers": {
+            "customer_count": 122,
+            "percentage_of_total": 12.2,
+            "average_age": 37.26639344262295,
+            "average_income": 62830.17930327869,
+            "average_recency": 16.540983606557376,
+            "average_frequency": 19.147540983606557,
+            "average_monetary": 3718.1244672131147,
+            "average_spending_per_tx": 196.23480649440214,
+            "churn_rate": 0.0
+        }
+    }
+}

@@ -1,0 +1,23 @@
+# Use Node 20 base image
+FROM node:20-alpine
+
+# Set working directory inside the container
+WORKDIR /app
+
+# Copy package manifest files
+COPY frontend/package.json frontend/package-lock.json* ./
+
+# Install dependencies
+RUN npm install
+
+# Copy all frontend files to workdir
+COPY frontend/ .
+
+# Build production assets
+RUN npm run build
+
+# Expose React port
+EXPOSE 3000
+
+# Serve static directory dist using npx serve
+CMD ["npx", "-y", "serve", "-s", "dist", "-l", "3000"]
